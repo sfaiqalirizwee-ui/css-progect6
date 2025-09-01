@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Flexbox Website</title>
+</head>
+<style>
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background: #333;
+      color: #fff;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      color: rgb(0, 0, 0);
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    /* CONTENT SECTION */
+    .content {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .content h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      flex: 1 1 calc(20% - 20px); /* 5 columns */
+      min-width: 220px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+</style>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>My Website</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Welcome to My Website</h2>
+    <p>A simple responsive website using Flexbox layout</p>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="content">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Service 1</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, quae.</p>
+      </div>
+      <div class="card">
+        <h3>Service 2</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, quae.</p>
+      </div>
+      <div class="card">
+        <h3>Service 3</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, quae.</p>
+      </div>
+      <div class="card">
+        <h3>Service 4</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, quae.</p>
+      </div>
+      <div class="card">
+        <h3>Service 5</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, quae.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 My Website | All rights reserved</p>
+  </footer>
+
+</body>
+</html>
